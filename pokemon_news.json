@@ -1,33 +1,11 @@
 {
-  "updated_at": "2026-11-27T17:28:33.084380+00:00",
+  "updated_at": "2026-11-28T16:12:03.677678+00:00",
   "sources_ok": [
     "FR",
     "JP"
   ],
   "source_errors": {},
   "items": [
-    {
-      "country": "JP",
-      "title": "ピカチュウのカードイラストがフィギュアになって登場！",
-      "url": "https://www.pokemon-card.com/info/005764.html",
-      "type": "Produit JCC",
-      "release_date": "2026-11-27",
-      "status": "date_extraite_a_verifier",
-      "source": "Pokémon Card officiel JP",
-      "image": null,
-      "image_url": null
-    },
-    {
-      "country": "JP",
-      "title": "ポケモンカードゲーム MEGA 拡張パック「ハドウシーカー」",
-      "url": "https://www.pokemon-card.com/ex/m7/",
-      "type": "Booster",
-      "release_date": "2026-11-27",
-      "status": "date_extraite_a_verifier",
-      "source": "Pokémon Card officiel JP",
-      "image": "https://www.pokemon-card.com/ex/m7/assets/images/ogp.png",
-      "image_url": "https://www.pokemon-card.com/ex/m7/assets/images/ogp.png"
-    },
     {
       "country": "FR",
       "title": "AVIS MÉDIA : le Pokémon légendaire Méga-Rayquaza-ex fond dans le combat avec la nouvelle extension Méga‑Évolution – Règne Delta du Jeu de Cartes à Collectionner Pokémon disponible aujourd’hui",
