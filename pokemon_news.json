@@ -1,13 +1,33 @@
 {
-  "updated_at": "2026-11-29T16:18:47.483200+00:00",
+  "updated_at": "2026-11-30T20:16:11.652136+00:00",
   "sources_ok": [
     "FR",
     "JP"
   ],
-  "source_errors": {
-    "https://pokemon.gamespress.com/fr/": "HTTPSConnectionPool(host='pokemon.gamespress.com', port=443): Read timed out. (read timeout=25)"
-  },
+  "source_errors": {},
   "items": [
+    {
+      "country": "FR",
+      "title": "AVIS MÉDIA : le Pokémon légendaire Méga-Rayquaza-ex fond dans le combat avec la nouvelle extension Méga‑Évolution – Règne Delta du Jeu de Cartes à Collectionner Pokémon disponible aujourd’hui",
+      "url": "https://pokemon.gamespress.com/fr/AVIS-MEDIA-le-Pokemon-legendaire-Mega-Rayquaza-ex-fond-dans-le-c-89473",
+      "type": "Coffret",
+      "release_date": "2027-02-04",
+      "status": "date_extraite_a_verifier",
+      "source": "Pokémon officiel FR",
+      "image": "https://imgeucdn.gamespress.com/cdn/files/Pokemon/2026/08/201046-def6cfe8/Pokemon_TCG_Mega_Evolution—Delta_Reign_Logo_FR.png?w=360&mode=max&otf=y&quality=90&format=png&bgcolor=transparent&sky=ba7130a02c3beee923acad448a6ec344ec78771fd2af0b5ba0c205273a2d4930",
+      "image_url": "https://imgeucdn.gamespress.com/cdn/files/Pokemon/2026/08/201046-def6cfe8/Pokemon_TCG_Mega_Evolution—Delta_Reign_Logo_FR.png?w=360&mode=max&otf=y&quality=90&format=png&bgcolor=transparent&sky=ba7130a02c3beee923acad448a6ec344ec78771fd2af0b5ba0c205273a2d4930"
+    },
+    {
+      "country": "FR",
+      "title": "AVIS MÉDIA : les Pokémon Méga-Évolution Z font leurs débuts dans la nouvelle extension du JCC Pokémon bientôt disponible : Méga-Évolution – Poings Fluide",
+      "url": "https://pokemon.gamespress.com/fr/AVIS-MEDIA-les-Pokemon-Mega-Evolution-Z-font-leurs-debuts-dans-la-nouv",
+      "type": "Produit JCC",
+      "release_date": "2027-02-06",
+      "status": "date_extraite_a_verifier",
+      "source": "Pokémon officiel FR",
+      "image": "https://imgeucdn.gamespress.com/cdn/files/Pokemon/2026/11/191026-05fddb31/Pokemon_TCG_Mega_Evolution—Flowing_Fists_Logo_FR.png?w=360&mode=max&otf=y&quality=90&format=png&bgcolor=transparent&sky=b6316b106f1b6f16131cd4cf03fb1d5af803e2c80e7f20300a7986d5bf754892",
+      "image_url": "https://imgeucdn.gamespress.com/cdn/files/Pokemon/2026/11/191026-05fddb31/Pokemon_TCG_Mega_Evolution—Flowing_Fists_Logo_FR.png?w=360&mode=max&otf=y&quality=90&format=png&bgcolor=transparent&sky=b6316b106f1b6f16131cd4cf03fb1d5af803e2c80e7f20300a7986d5bf754892"
+    },
     {
       "country": "FR",
       "title": "L’extension Méga-Évolution – Poings Fluides du JCC Pokémon arrive le 6 février 2027",
